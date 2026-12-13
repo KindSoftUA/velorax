@@ -1,0 +1,481 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- WordPress eXtended RSS (WXR) 1.2 Demo Import File for Velorax Theme -->
+<rss version="2.0"
+	xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:wp="http://wordpress.org/export/1.2/"
+>
+<channel>
+	<title>Velorax SaaS &amp; AI Demo</title>
+	<link>https://veloraxtheme.example.com</link>
+	<description>Autonomous AI workflows, live product telemetry, and developer-first infrastructure.</description>
+	<pubDate>Sun, 06 Dec 2026 10:00:00 +0000</pubDate>
+	<language>en-US</language>
+	<wp:wxr_version>1.2</wp:wxr_version>
+	<wp:base_site_url>https://veloraxtheme.example.com</wp:base_site_url>
+	<wp:base_blog_url>https://veloraxtheme.example.com</wp:base_blog_url>
+
+	<wp:author>
+		<wp:author_id>1</wp:author_id>
+		<wp:author_login><![CDATA[velorax_admin]]></wp:author_login>
+		<wp:author_email><![CDATA[team@veloraxcloud.example]]></wp:author_email>
+		<wp:author_display_name><![CDATA[Velorax Editorial]]></wp:author_display_name>
+		<wp:author_first_name><![CDATA[Velorax]]></wp:author_first_name>
+		<wp:author_last_name><![CDATA[Team]]></wp:author_last_name>
+	</wp:author>
+
+	<!-- Categories -->
+	<wp:category>
+		<wp:term_id>10</wp:term_id>
+		<wp:category_nicename><![CDATA[architecture]]></wp:category_nicename>
+		<wp:category_parent><![CDATA[]]></wp:category_parent>
+		<wp:cat_name><![CDATA[Architecture]]></wp:cat_name>
+	</wp:category>
+	<wp:category>
+		<wp:term_id>11</wp:term_id>
+		<wp:category_nicename><![CDATA[product]]></wp:category_nicename>
+		<wp:category_parent><![CDATA[]]></wp:category_parent>
+		<wp:cat_name><![CDATA[Product]]></wp:cat_name>
+	</wp:category>
+	<wp:category>
+		<wp:term_id>12</wp:term_id>
+		<wp:category_nicename><![CDATA[security]]></wp:category_nicename>
+		<wp:category_parent><![CDATA[]]></wp:category_parent>
+		<wp:cat_name><![CDATA[Security]]></wp:cat_name>
+	</wp:category>
+	<wp:category>
+		<wp:term_id>13</wp:term_id>
+		<wp:category_nicename><![CDATA[case-studies]]></wp:category_nicename>
+		<wp:category_parent><![CDATA[]]></wp:category_parent>
+		<wp:cat_name><![CDATA[Case Studies]]></wp:cat_name>
+	</wp:category>
+
+	<!-- Navigation Menu Terms -->
+	<wp:term>
+		<wp:term_id>20</wp:term_id>
+		<wp:term_taxonomy><![CDATA[nav_menu]]></wp:term_taxonomy>
+		<wp:term_slug><![CDATA[velorax-primary]]></wp:term_slug>
+		<wp:term_name><![CDATA[Velorax Primary]]></wp:term_name>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>21</wp:term_id>
+		<wp:term_taxonomy><![CDATA[nav_menu]]></wp:term_taxonomy>
+		<wp:term_slug><![CDATA[footer-product]]></wp:term_slug>
+		<wp:term_name><![CDATA[Footer Product]]></wp:term_name>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>22</wp:term_id>
+		<wp:term_taxonomy><![CDATA[nav_menu]]></wp:term_taxonomy>
+		<wp:term_slug><![CDATA[footer-company]]></wp:term_slug>
+		<wp:term_name><![CDATA[Footer Company]]></wp:term_name>
+	</wp:term>
+
+	<!-- Pages -->
+	<item>
+		<title>Home</title>
+		<link>https://veloraxtheme.example.com/</link>
+		<pubDate>Sun, 06 Dec 2026 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[velorax_admin]]></dc:creator>
+		<guid isPermaLink="false">https://veloraxtheme.example.com/?page_id=101</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>Flagship Velorax SaaS &amp; AI landing page rendered via front-page.php.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>101</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-06 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-06 09:00:00]]></wp:post_date_gmt>
+		<wp:post_name><![CDATA[home]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>1</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+	</item>
+
+	<item>
+		<title>Blog</title>
+		<link>https://veloraxtheme.example.com/blog/</link>
+		<pubDate>Sun, 06 Dec 2026 09:05:00 +0000</pubDate>
+		<dc:creator><![CDATA[velorax_admin]]></dc:creator>
+		<guid isPermaLink="false">https://veloraxtheme.example.com/?page_id=102</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>102</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-06 09:05:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-06 09:05:00]]></wp:post_date_gmt>
+		<wp:post_name><![CDATA[blog]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>2</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+	</item>
+
+	<item>
+		<title>About</title>
+		<link>https://veloraxtheme.example.com/about/</link>
+		<pubDate>Sun, 06 Dec 2026 09:10:00 +0000</pubDate>
+		<dc:creator><![CDATA[velorax_admin]]></dc:creator>
+		<guid isPermaLink="false">https://veloraxtheme.example.com/?page_id=103</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:heading --><h2>Engineering the control plane for autonomous software</h2><!-- /wp:heading -->
+<!-- wp:paragraph --><p>Founded by distributed systems engineers, Velorax helps product teams bridge prototype notebooks and resilient production infrastructure with deterministic routing, semantic caching, and zero-trust guardrails.</p><!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} --><h3>Global Edge Presence</h3><!-- /wp:heading -->
+<!-- wp:paragraph --><p>Our inference gateway operates across 38 edge points of presence in North America, Europe, and APAC with a 99.99% uptime SLA.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[Learn about the engineering mission behind Velorax Cloud.]]></excerpt:encoded>
+		<wp:post_id>103</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-06 09:10:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-06 09:10:00]]></wp:post_date_gmt>
+		<wp:post_name><![CDATA[about]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>3</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_wp_page_template]]></wp:meta_key>
+			<wp:meta_value><![CDATA[templates/template-about.php]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title>Features</title>
+		<link>https://veloraxtheme.example.com/features/</link>
+		<pubDate>Sun, 06 Dec 2026 09:12:00 +0000</pubDate>
+		<dc:creator><![CDATA[velorax_admin]]></dc:creator>
+		<guid isPermaLink="false">https://veloraxtheme.example.com/?page_id=105</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[Explore autonomous multi-agent pipelines, sub-30ms edge routing, and type-safe SDKs.]]></excerpt:encoded>
+		<wp:post_id>105</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-06 09:12:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-06 09:12:00]]></wp:post_date_gmt>
+		<wp:post_name><![CDATA[features]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>4</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_wp_page_template]]></wp:meta_key>
+			<wp:meta_value><![CDATA[templates/template-features.php]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title>Pricing</title>
+		<link>https://veloraxtheme.example.com/pricing/</link>
+		<pubDate>Sun, 06 Dec 2026 09:13:00 +0000</pubDate>
+		<dc:creator><![CDATA[velorax_admin]]></dc:creator>
+		<guid isPermaLink="false">https://veloraxtheme.example.com/?page_id=106</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[Transparent monthly and annual plans designed to scale with your product team.]]></excerpt:encoded>
+		<wp:post_id>106</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-06 09:13:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-06 09:13:00]]></wp:post_date_gmt>
+		<wp:post_name><![CDATA[pricing]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>5</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_wp_page_template]]></wp:meta_key>
+			<wp:meta_value><![CDATA[templates/template-pricing.php]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title>Contact</title>
+		<link>https://veloraxtheme.example.com/contact/</link>
+		<pubDate>Sun, 06 Dec 2026 09:15:00 +0000</pubDate>
+		<dc:creator><![CDATA[velorax_admin]]></dc:creator>
+		<guid isPermaLink="false">https://veloraxtheme.example.com/?page_id=104</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>Looking for custom VPC deployment, HIPAA BAA agreements, or volume enterprise pricing? Reach out directly using the form.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>104</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-06 09:15:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-06 09:15:00]]></wp:post_date_gmt>
+		<wp:post_name><![CDATA[contact]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>4</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_wp_page_template]]></wp:meta_key>
+			<wp:meta_value><![CDATA[templates/template-contact.php]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<!-- Blog Posts -->
+	<item>
+		<title>Designing Deterministic Fallback Chains for Multi-LLM Gateways</title>
+		<link>https://veloraxtheme.example.com/deterministic-fallback-chains/</link>
+		<pubDate>Sat, 05 Dec 2026 11:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[velorax_admin]]></dc:creator>
+		<guid isPermaLink="false">https://veloraxtheme.example.com/?p=201</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>Production AI applications cannot afford single-provider outages. When an upstream inference API experiences elevated tail latency, smart circuit breakers must reroute traffic within milliseconds without corrupting structured JSON schemas.</p><!-- /wp:paragraph -->
+<!-- wp:heading --><h2>Semantic Caching at the Edge</h2><!-- /wp:heading -->
+<!-- wp:paragraph --><p>By embedding frequent normalization queries in edge memory, Velorax resolves 34% of repetitive classification calls in under 9ms before an external model is even invoked.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[How circuit breakers and semantic caching keep p95 latency under 30ms during provider brownouts.]]></excerpt:encoded>
+		<wp:post_id>201</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-05 11:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-05 11:00:00]]></wp:post_date_gmt>
+		<wp:post_name><![CDATA[deterministic-fallback-chains]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<category domain="category" nicename="architecture"><![CDATA[Architecture]]></category>
+	</item>
+
+	<item>
+		<title>Introducing Velorax 2.4: Live Canary Prompt Deployments</title>
+		<link>https://veloraxtheme.example.com/velorax-2-4-canary-prompts/</link>
+		<pubDate>Thu, 03 Dec 2026 14:30:00 +0000</pubDate>
+		<dc:creator><![CDATA[velorax_admin]]></dc:creator>
+		<guid isPermaLink="false">https://veloraxtheme.example.com/?p=202</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>Shipping prompt changes straight to 100% of production traffic is risky. Today we are rolling out Canary Prompt Deployments with automated evaluation gates and instant traffic rollback.</p><!-- /wp:paragraph -->
+<!-- wp:heading --><h2>Continuous Evaluation in CI</h2><!-- /wp:heading -->
+<!-- wp:paragraph --><p>Every pull request runs against your golden dataset, reporting accuracy, cost delta, and latency percentiles directly inside GitHub checks.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[Ship prompt revisions with automated eval gates and traffic splitting right from your CI pipeline.]]></excerpt:encoded>
+		<wp:post_id>202</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-03 14:30:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-03 14:30:00]]></wp:post_date_gmt>
+		<wp:post_name><![CDATA[velorax-2-4-canary-prompts]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<category domain="category" nicename="product"><![CDATA[Product]]></category>
+	</item>
+
+	<item>
+		<title>Zero-Trust PII Redaction at the Inference Edge</title>
+		<link>https://veloraxtheme.example.com/zero-trust-pii-redaction/</link>
+		<pubDate>Tue, 01 Dec 2026 10:15:00 +0000</pubDate>
+		<dc:creator><![CDATA[velorax_admin]]></dc:creator>
+		<guid isPermaLink="false">https://veloraxtheme.example.com/?p=203</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>Enterprise legal and compliance teams demand guarantees that customer tax IDs, IBANs, and health identifiers never reach third-party foundation model logs. Here is how our Rust-powered edge scanner redacts sensitive spans in under 1.2ms.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[A deep dive into sub-millisecond token masking before payloads ever leave your compliance boundary.]]></excerpt:encoded>
+		<wp:post_id>203</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-01 10:15:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-01 10:15:00]]></wp:post_date_gmt>
+		<wp:post_name><![CDATA[zero-trust-pii-redaction]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<category domain="category" nicename="security"><![CDATA[Security]]></category>
+	</item>
+
+	<!-- Case Studies CPT -->
+	<item>
+		<title>Automating enterprise onboarding with multi-agent verification</title>
+		<link>https://veloraxtheme.example.com/case-studies/linearops-onboarding/</link>
+		<pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[velorax_admin]]></dc:creator>
+		<guid isPermaLink="false">https://veloraxtheme.example.com/?post_type=velorax_case_study&amp;p=301</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>LinearOps needed to accelerate B2B customer verification across 40+ jurisdictions without sacrificing auditability. By migrating to Velorax's multi-agent DAG pipelines, compliance review cycles dropped from 4 days to 12 minutes.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[How LinearOps reduced manual compliance reviews from 4 days to 12 minutes globally.]]></excerpt:encoded>
+		<wp:post_id>301</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-04 12:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-04 12:00:00]]></wp:post_date_gmt>
+		<wp:post_name><![CDATA[linearops-onboarding]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<category domain="category" nicename="case-studies"><![CDATA[Case Studies]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_velorax_client_name]]></wp:meta_key>
+			<wp:meta_value><![CDATA[LinearOps Inc.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_velorax_key_metric]]></wp:meta_key>
+			<wp:meta_value><![CDATA[+310% Pipeline Speed]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_velorax_timeline]]></wp:meta_key>
+			<wp:meta_value><![CDATA[4 Weeks]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title>Scaling semantic caching across 18M daily developer queries</title>
+		<link>https://veloraxtheme.example.com/case-studies/quantix-semantic-cache/</link>
+		<pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[velorax_admin]]></dc:creator>
+		<guid isPermaLink="false">https://veloraxtheme.example.com/?post_type=velorax_case_study&amp;p=302</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>Quantix Cloud migrated three fragmented LLM gateways onto Velorax Edge Routing in two sprints, cutting monthly token spend by 46% while improving developer IDE autocomplete responsiveness.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[Migrating fragmented LLM gateways onto Velorax Edge Routing in two sprints.]]></excerpt:encoded>
+		<wp:post_id>302</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-02 12:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-02 12:00:00]]></wp:post_date_gmt>
+		<wp:post_name><![CDATA[quantix-semantic-cache]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<category domain="category" nicename="case-studies"><![CDATA[Case Studies]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_velorax_client_name]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Quantix Cloud]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_velorax_key_metric]]></wp:meta_key>
+			<wp:meta_value><![CDATA[-46% Inference Cost]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_velorax_timeline]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2 Sprints]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title>Zero-PII real-time fraud scoring for European neo-banking</title>
+		<link>https://veloraxtheme.example.com/case-studies/veloce-fraud-scoring/</link>
+		<pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[velorax_admin]]></dc:creator>
+		<guid isPermaLink="false">https://veloraxtheme.example.com/?post_type=velorax_case_study&amp;p=303</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>Veloce FinTech deployed deterministic PII guardrails across three EU regions, achieving 99.99% uptime SLA and passing BaFin-aligned security audits in under 48 hours.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[Deploying deterministic guardrails with sub-30ms inference across three regions.]]></excerpt:encoded>
+		<wp:post_id>303</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-30 12:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-30 12:00:00]]></wp:post_date_gmt>
+		<wp:post_name><![CDATA[veloce-fraud-scoring]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<category domain="category" nicename="case-studies"><![CDATA[Case Studies]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_velorax_client_name]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Veloce FinTech]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_velorax_key_metric]]></wp:meta_key>
+			<wp:meta_value><![CDATA[99.99% SLA Uptime]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_velorax_timeline]]></wp:meta_key>
+			<wp:meta_value><![CDATA[6 Weeks]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<!-- Primary Navigation Menu Items -->
+	<item>
+		<title>Features</title>
+		<link>https://veloraxtheme.example.com/#features</link>
+		<pubDate>Sun, 06 Dec 2026 09:20:00 +0000</pubDate>
+		<dc:creator><![CDATA[velorax_admin]]></dc:creator>
+		<guid isPermaLink="false">https://veloraxtheme.example.com/?p=401</guid>
+		<wp:post_id>401</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-06 09:20:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-06 09:20:00]]></wp:post_date_gmt>
+		<wp:post_name><![CDATA[menu-features]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>1</wp:menu_order>
+		<wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
+		<category domain="nav_menu" nicename="velorax-primary"><![CDATA[Velorax Primary]]></category>
+		<wp:postmeta><wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key><wp:meta_value><![CDATA[custom]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_menu_item_url]]></wp:meta_key><wp:meta_value><![CDATA[/features/]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title>About</title>
+		<link>https://veloraxtheme.example.com/about/</link>
+		<pubDate>Sun, 06 Dec 2026 09:21:00 +0000</pubDate>
+		<dc:creator><![CDATA[velorax_admin]]></dc:creator>
+		<guid isPermaLink="false">https://veloraxtheme.example.com/?p=402</guid>
+		<wp:post_id>402</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-06 09:21:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-06 09:21:00]]></wp:post_date_gmt>
+		<wp:post_name><![CDATA[menu-platform]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>2</wp:menu_order>
+		<wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
+		<category domain="nav_menu" nicename="velorax-primary"><![CDATA[Velorax Primary]]></category>
+		<wp:postmeta><wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key><wp:meta_value><![CDATA[custom]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_menu_item_url]]></wp:meta_key><wp:meta_value><![CDATA[/about/]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title>Case Studies</title>
+		<link>https://veloraxtheme.example.com/category/case-studies/</link>
+		<pubDate>Sun, 06 Dec 2026 09:22:00 +0000</pubDate>
+		<dc:creator><![CDATA[velorax_admin]]></dc:creator>
+		<guid isPermaLink="false">https://veloraxtheme.example.com/?p=403</guid>
+		<wp:post_id>403</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-06 09:22:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-06 09:22:00]]></wp:post_date_gmt>
+		<wp:post_name><![CDATA[menu-case-studies]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>3</wp:menu_order>
+		<wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
+		<category domain="nav_menu" nicename="velorax-primary"><![CDATA[Velorax Primary]]></category>
+		<wp:postmeta><wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key><wp:meta_value><![CDATA[custom]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_menu_item_url]]></wp:meta_key><wp:meta_value><![CDATA[/category/case-studies/]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title>Pricing</title>
+		<link>https://veloraxtheme.example.com/pricing/</link>
+		<pubDate>Sun, 06 Dec 2026 09:23:00 +0000</pubDate>
+		<dc:creator><![CDATA[velorax_admin]]></dc:creator>
+		<guid isPermaLink="false">https://veloraxtheme.example.com/?p=404</guid>
+		<wp:post_id>404</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-06 09:23:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-06 09:23:00]]></wp:post_date_gmt>
+		<wp:post_name><![CDATA[menu-pricing]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>4</wp:menu_order>
+		<wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
+		<category domain="nav_menu" nicename="velorax-primary"><![CDATA[Velorax Primary]]></category>
+		<wp:postmeta><wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key><wp:meta_value><![CDATA[custom]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_menu_item_url]]></wp:meta_key><wp:meta_value><![CDATA[/pricing/]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title>Blog</title>
+		<link>https://veloraxtheme.example.com/blog/</link>
+		<pubDate>Sun, 06 Dec 2026 09:24:00 +0000</pubDate>
+		<dc:creator><![CDATA[velorax_admin]]></dc:creator>
+		<guid isPermaLink="false">https://veloraxtheme.example.com/?p=405</guid>
+		<wp:post_id>405</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-06 09:24:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-06 09:24:00]]></wp:post_date_gmt>
+		<wp:post_name><![CDATA[menu-blog]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>5</wp:menu_order>
+		<wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
+		<category domain="nav_menu" nicename="velorax-primary"><![CDATA[Velorax Primary]]></category>
+		<wp:postmeta><wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key><wp:meta_value><![CDATA[custom]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_menu_item_url]]></wp:meta_key><wp:meta_value><![CDATA[/blog/]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title>Contact</title>
+		<link>https://veloraxtheme.example.com/contact/</link>
+		<pubDate>Sun, 06 Dec 2026 09:25:00 +0000</pubDate>
+		<dc:creator><![CDATA[velorax_admin]]></dc:creator>
+		<guid isPermaLink="false">https://veloraxtheme.example.com/?p=406</guid>
+		<wp:post_id>406</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-06 09:25:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-06 09:25:00]]></wp:post_date_gmt>
+		<wp:post_name><![CDATA[menu-contact]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>6</wp:menu_order>
+		<wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
+		<category domain="nav_menu" nicename="velorax-primary"><![CDATA[Velorax Primary]]></category>
+		<wp:postmeta><wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key><wp:meta_value><![CDATA[custom]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_menu_item_url]]></wp:meta_key><wp:meta_value><![CDATA[/contact/]]></wp:meta_value></wp:postmeta>
+	</item>
+</channel>
+</rss>

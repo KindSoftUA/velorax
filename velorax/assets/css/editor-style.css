@@ -1,0 +1,25 @@
+/*
+ * Velorax Block & Classic Editor Stylesheet
+ */
+
+body {
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  color: #f8fafc;
+  background-color: #090b10;
+  line-height: 1.65;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: #f8fafc;
+}
+
+a {
+  color: #06b6d4;
+}
+
+code, pre {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+}

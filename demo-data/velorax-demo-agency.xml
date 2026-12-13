@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- WordPress eXtended RSS (WXR) 1.2 Demo Import File: Digital & AI Agency Variation -->
+<rss version="2.0"
+	xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:wp="http://wordpress.org/export/1.2/"
+>
+<channel>
+	<title>Velorax Digital &amp; AI Agency Demo</title>
+	<link>https://kindsoftua.com/</link>
+	<description>Custom AI Engineering, SaaS Product Design &amp; Cloud Automation Studio.</description>
+	<pubDate>Mon, 07 Dec 2026 01:00:00 +0000</pubDate>
+	<language>en-US</language>
+	<wp:wxr_version>1.2</wp:wxr_version>
+
+	<wp:category>
+		<wp:term_id>10</wp:term_id>
+		<wp:category_nicename><![CDATA[case-notes]]></wp:category_nicename>
+		<wp:cat_name><![CDATA[Case Notes]]></wp:cat_name>
+	</wp:category>
+	<wp:category>
+		<wp:term_id>11</wp:term_id>
+		<wp:category_nicename><![CDATA[engineering]]></wp:category_nicename>
+		<wp:cat_name><![CDATA[Engineering]]></wp:cat_name>
+	</wp:category>
+	<wp:category>
+		<wp:term_id>13</wp:term_id>
+		<wp:category_nicename><![CDATA[case-studies]]></wp:category_nicename>
+		<wp:cat_name><![CDATA[Case Studies]]></wp:cat_name>
+	</wp:category>
+
+	<wp:term>
+		<wp:term_id>20</wp:term_id>
+		<wp:term_taxonomy><![CDATA[nav_menu]]></wp:term_taxonomy>
+		<wp:term_slug><![CDATA[velorax-primary]]></wp:term_slug>
+		<wp:term_name><![CDATA[Velorax Primary]]></wp:term_name>
+	</wp:term>
+
+	<item>
+		<title>Home</title>
+		<wp:post_id>101</wp:post_id>
+		<wp:post_name><![CDATA[home]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>Velorax Digital &amp; AI Agency Home</p><!-- /wp:paragraph -->]]></content:encoded>
+	</item>
+	<item>
+		<title>Blog</title>
+		<wp:post_id>102</wp:post_id>
+		<wp:post_name><![CDATA[blog]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+	</item>
+	<item>
+		<title>Contact</title>
+		<wp:post_id>104</wp:post_id>
+		<wp:post_name><![CDATA[contact]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:postmeta><wp:meta_key><![CDATA[_wp_page_template]]></wp:meta_key><wp:meta_value><![CDATA[templates/template-contact.php]]></wp:meta_value></wp:postmeta>
+	</item>
+
+	<item>
+		<title>How We Shipped a B2B SaaS Portal in 5 Weeks</title>
+		<wp:post_id>201</wp:post_id>
+		<wp:post_name><![CDATA[b2b-saas-portal-5-weeks]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<category domain="category" nicename="engineering"><![CDATA[Engineering]]></category>
+		<excerpt:encoded><![CDATA[Sprint-by-sprint architecture breakdown of our modular design system and API gateway rollout.]]></excerpt:encoded>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>Our engineering squad partnered with a Series A logistics platform to replace legacy spreadsheets with a real-time multi-tenant portal.</p><!-- /wp:paragraph -->]]></content:encoded>
+	</item>
+
+	<item>
+		<title>AI Support Triage &amp; CRM Automation for RetailOS</title>
+		<wp:post_id>301</wp:post_id>
+		<wp:post_name><![CDATA[retailos-ai-triage]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<category domain="category" nicename="case-studies"><![CDATA[Case Studies]]></category>
+		<excerpt:encoded><![CDATA[Automated 78% of tier-1 ticket routing and cut response SLA from 6 hours to 90 seconds.]]></excerpt:encoded>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>Full CRM integration, custom classifier prompts, and real-time human handoff dashboards delivered in 3 weeks.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<wp:postmeta><wp:meta_key><![CDATA[_velorax_client_name]]></wp:meta_key><wp:meta_value><![CDATA[RetailOS Europe]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_velorax_key_metric]]></wp:meta_key><wp:meta_value><![CDATA[78% Auto-Resolved]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_velorax_timeline]]></wp:meta_key><wp:meta_value><![CDATA[3 Weeks]]></wp:meta_value></wp:postmeta>
+	</item>
+</channel>
+</rss>

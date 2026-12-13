@@ -1,0 +1,19 @@
+{
+  "theme": "velorax",
+  "version": "1.2.0",
+  "mods": {
+    "velorax_default_color_mode": "dark",
+    "velorax_accent_primary": "#6366F1",
+    "velorax_accent_secondary": "#06B6D4",
+    "velorax_hero_badge": "Velorax AI Engine 2.4 is live",
+    "velorax_hero_title": "Ship autonomous workflows at enterprise velocity.",
+    "velorax_hero_subtitle": "Orchestrate AI agents, real-time telemetry, and customer pipelines from one unified control plane designed for modern product teams.",
+    "velorax_hero_cta_text": "Start Free Trial",
+    "velorax_hero_cta_url": "#pricing",
+    "velorax_hero_secondary_text": "Book Live Demo",
+    "velorax_hero_secondary_url": "/contact/",
+    "velorax_header_cta_label": "Get Started",
+    "velorax_header_cta_url": "#pricing",
+    "velorax_footer_copyright": "© 2026 Velorax Cloud Inc. Crafted for high-growth teams."
+  }
+}
